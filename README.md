@@ -26,7 +26,7 @@ runtime loader that injects modded files into tekken 8's `tkdata.bin` so modders
 <img width="720" alt="image" src="https://github.com/user-attachments/assets/7ca212a4-78af-4574-a0f3-8a06b2457235" />
 
 **[NEAS web shop](https://github.com/dawc17/neas-nettbutikk)**: react / tailwind / firebase<br>
-e-commerce site built for a NEAS brief during school. user/admin roles, an admin panel for products, persistent carts + favorites, reviews.
+e-commerce site built for a NEAS brief during school. user/admin roles, an admin panel for products, persistent carts + favorites, reviews.<br>
 <img width="720" alt="neas-nettbutikk" src="https://github.com/user-attachments/assets/d8bb7a9f-0959-4d54-a04d-7b4afeb532ca" />
 
 **[John Flavortown](https://github.com/dawc17/John-Flavortown)** + **[FlavorLineTool](https://github.com/dawc17/FlavorLineTool)**: python<br>
