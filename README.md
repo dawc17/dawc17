@@ -11,7 +11,6 @@ right now i'm an apprentice software developer (lærling, IT-utviklerfaget) at [
 
 **[Voxel Engine](https://github.com/dawc17/Engine)**: c++17 / opengl 4.6<br>
 minecraft-style engine written from scratch, about 25k lines of my own code. threaded chunk streaming, greedy meshing, cheese + spaghetti caves, flowing water, a survival loop. builds on linux + windows, with ci, unit tests and tagged releases.
-<!-- TODO: swap in a short gif of flying through terrain, it'll get way more attention than the static screenshot -->
 <img width="720" alt="engine" src="https://github.com/user-attachments/assets/199d29b7-33ae-4429-9bb1-de321a2e3a43" />
 
 **[Project Eclipse](https://projecteclipse.fyi)**: c# / unity · *closed source*<br>
@@ -23,13 +22,11 @@ desktop editor for tekken 8 moveset and customization data. i added stage list s
 <img width="720" alt="image" src="https://github.com/user-attachments/assets/49b7ff39-35a9-4a53-96dd-89ed556d0c6e" />
 
 **[Polaris TKDataModLoader](https://github.com/umin135/Polaris_TKDataModLoader)**: c++ · *contributor, closed source*<br>
-runtime loader that injects modded files into tekken 8's `tkdata.bin` so modders don't have to repack the whole archive.
-<!-- TODO: one line on what YOU built in the private repo, e.g. "i wrote the X / reversed the Y". without it, readers only see your readme commits -->
+runtime loader that injects modded files into tekken 8's `tkdata.bin` so modders don't have to repack the whole archive. i wrote the flatbuffers data overloader (hooking the game's own parser) and the `.tkmod` package loader, got the first custom stage into stage select with a code cave in the stage parser, and reversed the game's text hashing so mods can add their own item names.
 <img width="720" alt="image" src="https://github.com/user-attachments/assets/7ca212a4-78af-4574-a0f3-8a06b2457235" />
 
 **[NEAS web shop](https://github.com/dawc17/neas-nettbutikk)**: react / tailwind / firebase<br>
 e-commerce site built for a NEAS brief during school. user/admin roles, an admin panel for products, persistent carts + favorites, reviews.
-<!-- TODO: add a screenshot or a live demo link -->
 <img width="720" alt="neas-nettbutikk" src="https://github.com/user-attachments/assets/d8bb7a9f-0959-4d54-a04d-7b4afeb532ca" />
 
 **[John Flavortown](https://github.com/dawc17/John-Flavortown)** + **[FlavorLineTool](https://github.com/dawc17/FlavorLineTool)**: python<br>
@@ -47,5 +44,4 @@ discord bot and cli ([on pypi](https://pypi.org/project/flavorlinetool/)) for ha
 
 ---
 
-<!-- TODO: pick how people should reach you. a linkedin or a separate work email, NOT your personal gmail -->
 **contact:** [linkedin](https://www.linkedin.com/in/dawid-czaplicki-9b98b7362/) · [email](mailto:dawid.czaplicki@pm.me) · @czapladaw on discord
